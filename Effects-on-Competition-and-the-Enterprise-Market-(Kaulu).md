@@ -1,1 +1,0 @@
-### Effects on Competition and the Enterprise Market 
