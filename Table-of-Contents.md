@@ -1,4 +1,3 @@
-### Table of Contents
 
 1. [Linus Torvalds](google.com)
 
