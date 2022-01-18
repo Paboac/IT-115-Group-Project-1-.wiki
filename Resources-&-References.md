@@ -11,3 +11,4 @@
 > * [ZDNet: Linus Torvalds isn't worried about Microsoft taking over Linux](https://www.zdnet.com/article/linus-torvalds-isnt-worried-about-microsoft-taking-over-linux/)
 #### The Linux developer community
 https://en.wikipedia.org/wiki/Linux#Programming_on_Linux
+https://en.wikipedia.org/wiki/X86
