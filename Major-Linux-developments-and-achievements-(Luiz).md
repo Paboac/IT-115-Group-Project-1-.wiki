@@ -3,8 +3,11 @@ The first release of Linux was Linux v0.01, created by Linus Torvalds, and was r
 
 #### Slackware and Debian
 It only took two years until the first broadly successful Linux distribution was released, in the form of Slackware, and later that same year, Debian was first released. While Slackware quickly lost popularity due its slow releases, Debian, which didn't have as much initial success, has become one of the worlds most popular Linux distributions, and the source for many derivative distributions.
+
 ![Slackware logo](https://upload.wikimedia.org/wikipedia/commons/3/34/Slackware_logo.svg) ![Debian Logo](https://www.debian.org/logos/officiallogo-nd.svg)
 
+#### GNOME and KDE
+In the first distributions of Linux, most used implementations of the [X Window system](https://en.wikipedia.org/wiki/X_Window_System) (not to be confused with Windows)
 
 ***
 Luiz
