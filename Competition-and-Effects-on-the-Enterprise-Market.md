@@ -8,10 +8,10 @@ However, Microsoft has been an open source-first company, and has since been wel
 
 
 #### Red Hat
-Red Hat is a software company that provides open source software products. It was acquired by IBM in 2018 for $34B and is most associated with its own distribution of Linux. Red Hat curates, secures, and supports a Linux distribution—now known as Red Hat Enterprise Linux. Red Hat is one of the leading contributors to the Linux kernel and associated technologies in the greater open source community. [More information on Red Hat](https://www.redhat.com/en/topics/linux#is-red-hat-the-same-thing-as-linux)
+Red Hat is a software company that provides open source software products. It was acquired by IBM in 2018 for $34B and is most associated with its own distribution of Linux. Red Hat curates, secures, and supports a Linux distribution—now known as Red Hat Enterprise Linux. Red Hat is one of the leading contributors to the Linux kernel and associated technologies in the greater open source community. [More information on Red Hat](https://www.redhat.com/en/topics/linux#is-red-hat-the-same-thing-as-linux).
 
 
 ####  Effects on other markets
-Linux has affected our every day lives, including how we interact with technology via UI (User Interfaces) on all sorts of devices, including MacBooks, laptops, phones and tablets--  Apple OS, or MacOS is built on Linux. Many web services are built on Linux, including the enterprise [Microsoft Azure Cloud](https://azure.microsoft.com/en-us/overview/), and Amazon's [AWS (Amazon Web Services)](https://aws.amazon.com/about-aws/). 
+Linux has affected our every day lives, including how we interact with technology via UI (User Interfaces) on all sorts of devices, including MacBooks, laptops, phones and tablets--  Apple OS, or MacOS is built on Linux. Many enterprise cloud services are built on Linux, including the enterprise [Microsoft Azure Cloud](https://azure.microsoft.com/en-us/overview/), and [Amazon Web Services](https://aws.amazon.com/about-aws/). 
 
 ![SatyaLinux](https://miro.medium.com/max/1280/1*oB98tVbE3nMjhG5GYtJs8w.jpeg)
