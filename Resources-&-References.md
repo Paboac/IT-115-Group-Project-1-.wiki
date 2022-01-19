@@ -1,4 +1,3 @@
-### Resources & References
 
 #### Linus Torvalds, the creator of Linux
 
