@@ -20,4 +20,23 @@ A hefty price tag for a commercial Unix license or a compromise on development a
 <br/>
 In 1991, Linus Torvalds began to create an operating system for his new PC. Using MINIX and a GNU Project C Compiler, the project was released through his university and alongside collaboration with other developers would be released under a GNU GPL license. The same year would see a high-profile lawsuit within the scene between AT&T and the owners of Berkeley Software Distribution (BSD), a free Unix-based operating system that had continued development after AT&T had began restricting licensing. Interest in Linux as the link for a free and open source operating system would see Linux develop rapidly and soon Linux would be able to run software initially developed for Unix. BSD, GNU, and MINIX users began to flock to Linux and soon, in 1994 Linux 1.0.0 was released, and suitable for use in production environments. 
 
-
+<figure>
+  <p><img class=scaled src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Linus_Torvalds.jpeg/330px-Linus_Torvalds.jpeg"
+    alt="St. Tropez">
+  <figcaption>Saint Tropez and its
+    fort in the evening sun</figcaption>
+</figure>
+figure {
+  float: right;
+  width: 30%;
+  text-align: center;
+  font-style: italic;
+  font-size: smaller;
+  text-indent: 0;
+  border: thin silver solid;
+  margin: 0.5em;
+  padding: 0.5em;
+}
+img.scaled {
+  width: 100%;
+}
