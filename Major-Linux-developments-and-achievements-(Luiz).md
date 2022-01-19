@@ -6,7 +6,7 @@ It only took two years until the first broadly successful Linux distribution was
 
 ![Slackware logo](https://upload.wikimedia.org/wikipedia/commons/3/34/Slackware_logo.svg) ![Debian Logo](https://www.debian.org/logos/officiallogo-nd.svg)
 
-#### GNOME, KDE and XFCE
+#### GNOME, KDE and XFCE desktop environments
 In the first distributions of Linux, most used implementations of the [X Window system](https://en.wikipedia.org/wiki/X_Window_System) (not to be confused with Windows). But, starting around 1995, new desktop environments began to be developed, including three of the most popular ones today.
 
 - XFCE, the first to be released in 1996, began as a project on a web forum. 
