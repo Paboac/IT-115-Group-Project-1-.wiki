@@ -7,6 +7,6 @@ Summary goes here
 Contact Us: 
 * [Luiz Ramos](https://github.com/Alzavio)
 * [Louis](https://github.com/lashkscc)
-* [Kaulu](http://github.com/kauluka)
+* [Kaulu Kahapea-Aquino](http://github.com/kauluka)
 * [Pablo](https://github.com/Paboac)
 * [Faris](https://github.com/Fabsheru77)
