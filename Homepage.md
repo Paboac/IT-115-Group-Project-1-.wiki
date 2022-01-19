@@ -5,7 +5,7 @@ Summary goes here
 [Table of Contents](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Table-of-Contents)
 
 Contact Us: 
-* [Luiz](https://github.com/Alzavio)
+* [Luiz Ramos](https://github.com/Alzavio)
 * [Louis](https://github.com/lashkscc)
 * [Kaulu](http://github.com/kauluka)
 * [Pablo](https://github.com/Paboac)
