@@ -1,1 +1,2 @@
-## Major Linux developments and achievements
+#### First release
+The first release of Linux was Linux v0.01, created by Linus Torvalds, and was released to the public in September 1991. Although it was designed to function similar to another operating system at the time, Minix, it differentiated itself from it's very first release. This version was considered a "pre-alpha-release", and due to that it was a very basic kernel which only supported some hardware, such as a Finnish keyboard. 
