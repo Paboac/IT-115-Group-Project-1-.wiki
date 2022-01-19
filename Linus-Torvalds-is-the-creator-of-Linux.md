@@ -8,3 +8,4 @@ Over the years, the Linux community has often been confused over which of the tw
 
 On this birthday of Linux Kernel, I am going to list out some interesting facts about Linux that would certainly amaze you.
 
+ 
