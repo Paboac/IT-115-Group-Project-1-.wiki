@@ -14,3 +14,4 @@ https://en.wikipedia.org/wiki/Linux#Programming_on_Linux
 https://en.wikipedia.org/wiki/X86
 https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux
 https://getfedora.org/
+https://www.suse.com/company/history/
