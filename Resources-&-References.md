@@ -11,6 +11,9 @@
 > * [Linux kernel](https://en.wikipedia.org/wiki/Linux_kernel)
 > * [History of Linux](https://en.wikipedia.org/wiki/History_of_Linux
 )
+> * [Linux kernel](https://en.wikipedia.org/wiki/Linux_kernel)
+[GNU logo, CC BY-SA 2.0](https://en.wikipedia.org/wiki/GNU#/media/File:Heckert_GNU_white.svg)
+> * [Image of Linus Torvalds in 2002, CC BY-SA 3.0](https://en.wikipedia.org/wiki/History_of_Linux#/media/File:Linus_Torvalds.jpeg)
 #### Major Linux developments and achievements
 
 #### Effects on competition and the enterprise market
