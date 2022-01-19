@@ -1,5 +1,5 @@
 
-1. [Linus Torvalds](google.com)
+1. [The Linux Open Source Community](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Linux-Open-Source-Community)
 
 2. [The Creation of Linux](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/The-creation-of-Linux)
 
@@ -7,4 +7,4 @@
 
 4. [Effects on Competition and the Enterprise Market](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Effects-on-Competition-and-the-Enterprise-Market-(Kaulu))
 
-5. [The Linux Open Source Community](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Linux-Open-Source-Community)
+5. [Linus Torvalds](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Linus-Torvalds-is-the-creator-of-Linux)
