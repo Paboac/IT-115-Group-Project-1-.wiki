@@ -1,10 +1,11 @@
 
-1. [The Linux Open Source Community](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Linux-Open-Source-Community)
 
-2. [The Creation of Linux](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/The-creation-of-Linux)
+1. [The Creation of Linux](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/The-creation-of-Linux)
 
-3. [Major Linux Developments and Achievements](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Major-Linux-developments-and-achievements-(Luiz))
+2. [Major Linux Developments and Achievements](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Major-Linux-developments-and-achievements-(Luiz))
 
-4. [Effects on Competition and the Enterprise Market](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Effects-on-Competition-and-the-Enterprise-Market-(Kaulu))
+3. [Effects on Competition and the Enterprise Market](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Effects-on-Competition-and-the-Enterprise-Market-(Kaulu))
+
+4. [The Linux Open Source Community](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Linux-Open-Source-Community)
 
 5. [Linus Torvalds](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Linus-Torvalds-is-the-creator-of-Linux)
