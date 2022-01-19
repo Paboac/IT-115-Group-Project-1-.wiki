@@ -13,5 +13,5 @@
 > * [ Wiki Linux overview: Linux ](https://en.wikipedia.org/wiki/Linux#Programming_on_Linux)
 > * [ Wiki Intel x86 Architecture: Intel x86](https://en.wikipedia.org/wiki/X86)
 > * [ Red Hat Overview](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux)
-https://getfedora.org/
-https://www.suse.com/company/history/
+> * [Fedora Overview](https://getfedora.org/)
+> * [SuSe Overview](https://www.suse.com/company/history/)
