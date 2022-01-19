@@ -15,6 +15,7 @@ In 1983, soon after AT&T was freed of the 1956 antitrust decree, Richard Stallma
 A hefty price tag for a commercial Unix license or a compromise on development ability with the much cheaper MINIX was a frustrating decision developers faced in the early 1990s. The GNU project and software released under the GNU GPL granted the development scene all the required software an end-user may need but without the necessary free and open source kernel, there was no fully free and open source operating system. That gap was exactly what lead Linus to begin his project that would become Linux. 
 
 
+
 In 1991, Linus Torvalds began to create an operating system for his new PC. Using MINIX and a GNU Project C Compiler, the project was released through his university and alongside collaboration with other developers would be released under a GNU GPL license. The same year would see a high-profile lawsuit within the scene between AT&T and the owners of Berkeley Software Distribution (BSD), a free Unix-based operating system that had continued development after AT&T had began restricting licensing. Interest in Linux as the link for a free and open source operating system would see Linux develop rapidly and soon Linux would be able to run software initially developed for Unix. BSD, GNU, and MINIX users began to flock to Linux and soon, in 1994 Linux 1.0.0 was released, and suitable for use in production environments. 
 
 
