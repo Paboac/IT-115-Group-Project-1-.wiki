@@ -1,1 +1,1 @@
-[Homepage](https://github.com/Paboac/IT-115-Group-Project-1-/wiki) | [Resources & References](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Resources-&-References)
+[Homepage](https://github.com/Paboac/IT-115-Group-Project-1-/wiki) | [Table of contents](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Table-of-Contents) | [Resources & References](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Resources-&-References)
