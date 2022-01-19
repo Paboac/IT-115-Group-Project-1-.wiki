@@ -2,8 +2,15 @@
 
 #### Linus Torvalds, the creator of Linux
 
-#### The instigation of Linux
-
+#### The Creation of Linux
+> * [Dave McKay: Did Linux Kill Commercial Unix?](https://www.howtogeek.com/440147/did-linux-kill-commercial-unix/)
+> * [Bell Labs: Portability of C Programs and the UNIX System](https://www.bell-labs.com/usr/dmr/www/portpap.html)
+> * [Watzinger, et al; How Antitrust enforcement can spur innovation: Bell labs and the 1956 consent decree](https://economics.yale.edu/sites/default/files/how_antitrust_enforcement.pdf)
+> * [Softpanorama: How AT&T lawsuit helped to launch Linux into mainstream](http://www.softpanorama.org/People/Torvalds/Finland_period/att_lawsuit_as_a_launcher_for_linux.shtml
+)
+> * [Linux kernel](https://en.wikipedia.org/wiki/Linux_kernel)
+> * [History of Linux](https://en.wikipedia.org/wiki/History_of_Linux
+)
 #### Major Linux developments and achievements
 
 #### Effects on competition and the enterprise market
