@@ -1,4 +1,6 @@
-Linus Torvalds
+### Linus Torvalds
+*** 
+
 Starting with some fun facts: If you did not know already, Linux has two birthdays each year.
 
 On 25th August 1991, 21 years old Finnish computer science student Linus Torvalds sent a mail announcing that he was working on a new operating system which was ‘just a hobby, won’t be big and professional’.
