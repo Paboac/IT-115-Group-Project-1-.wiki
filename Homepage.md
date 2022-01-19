@@ -1,6 +1,6 @@
-Welcome to the IT-115-Group-Project-1 wiki on the History of Linux!
+Welcome to the IT-115-Group-Project-1 wiki on the Evolution of Linux!
 
-Summary goes here 
+Summary goes here (Louis to complete)
 
 [Table of Contents](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Table-of-Contents)
 
