@@ -10,7 +10,7 @@
 > * [IDG Insider Pro: "Microsoft Loves Linux"](https://www.idginsiderpro.com/article/3584911/how-microsoft-went-from-linux-is-a-cancer-to-microsoft-loves-linux.html)
 > * [ZDNet: Linus Torvalds isn't worried about Microsoft taking over Linux](https://www.zdnet.com/article/linus-torvalds-isnt-worried-about-microsoft-taking-over-linux/)
 #### The Linux developer community
-https://en.wikipedia.org/wiki/Linux#Programming_on_Linux
+> * [ Wiki Linux overview: "Linux"](https://en.wikipedia.org/wiki/Linux#Programming_on_Linux)
 https://en.wikipedia.org/wiki/X86
 https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux
 https://getfedora.org/
