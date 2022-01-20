@@ -23,4 +23,12 @@
 > * [Fedora Overview](https://getfedora.org/)
 > * [SuSe Overview](https://www.suse.com/company/history/)
 #### Linus Torvalds, the creator of Linux
-> * https://itsfoss.com/linus-torvalds-facts/
+> * [Linus Torvalds Facts](https://itsfoss.com/linus-torvalds-facts/)
+#### Major Linux developments and achievements 
+> * [A Linux Historical Timeline](https://learn.linksprite.com/pcduino/linux-applications/a-complete-historical-timeline-of-linux-evolution/)
+> * [Slackware Wikipedia](https://en.wikipedia.org/wiki/Slackware/)
+> * [Linux 0.01 Release Notes](https://mirrors.edge.kernel.org/pub/linux/kernel/Historic/old-versions/RELNOTES-0.01)
+> * [Debian Wikipedia](https://en.wikipedia.org/wiki/Debian)
+> * [Xfce Wikipedia](https://en.wikipedia.org/wiki/Xfce)
+> * [GNOME Wikipedia](https://en.wikipedia.org/wiki/GNOME)
+> * [KDE WIkipedia](https://en.wikipedia.org/wiki/KDE)
