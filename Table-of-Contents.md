@@ -8,4 +8,4 @@
 
 4. [The Linux Open Source Community (Pablo)](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Linux-Open-Source-Community)
 
-5. [Linus Torvalds (Faris)](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Linus-Torvalds-is-the-creator-of-Linux)
+5. [Linus Torvalds (Faris)](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Linus-Torvalds)
