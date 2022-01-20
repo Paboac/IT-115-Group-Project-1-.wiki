@@ -1,6 +1,4 @@
 
-#### Linus Torvalds, the creator of Linux
-
 #### The Creation of Linux
 > * [Dave McKay: Did Linux Kill Commercial Unix?](https://www.howtogeek.com/440147/did-linux-kill-commercial-unix/)
 > * [Bell Labs: Portability of C Programs and the UNIX System](https://www.bell-labs.com/usr/dmr/www/portpap.html)
@@ -24,3 +22,5 @@
 > * [ Red Hat Overview](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux)
 > * [Fedora Overview](https://getfedora.org/)
 > * [SuSe Overview](https://www.suse.com/company/history/)
+#### Linus Torvalds, the creator of Linux
+https://itsfoss.com/linus-torvalds-facts/
