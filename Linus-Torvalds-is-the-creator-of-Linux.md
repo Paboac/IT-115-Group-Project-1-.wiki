@@ -14,4 +14,5 @@ In early 1991, unhappy with MS-DOS and MINIX, Torvalds wanted to buy a UNIX syst
 Linux could have been called Freax In September ’91, Linus announced Linux (standing for ‘Linus’s MINIX’) and encouraged his colleagues to use its source code for wider distribution. Linus thought that the name Linux was too egotistical. He wanted to change it to Freax (based on free, freak and MINIX), but his friend Lemmarke had already created a directory called Linux on his FTP server. And thus the name Linux continued.
 ***
 https://itsfoss.com/linus-torvalds-facts/
+***
  
