@@ -32,4 +32,4 @@
 > * [Xfce Wikipedia](https://en.wikipedia.org/wiki/Xfce)
 > * [GNOME Wikipedia](https://en.wikipedia.org/wiki/GNOME)
 > * [KDE Wikipedia](https://en.wikipedia.org/wiki/KDE)
-> * [Android Wikipedia](https://en.wikipedia.org/wiki/Android_(operating_system))
+> * [Android (operating_system) Wikipedia](https://en.wikipedia.org/wiki/Android_(operating_system))
