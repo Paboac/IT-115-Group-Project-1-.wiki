@@ -1,5 +1,7 @@
 ### Linus Torvalds
 *** 
+<img align="right" width="250" src ="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQLEDyrSBcI5zwQsgqGjBE1D-o8L5HzC2Jyw&usqp=CAU"/>
+
 Starting with some fun facts: If you did not know already, Linux has two birthdays each year.
 On 25th August 1991, 21 years old Finnish computer science student Linus Torvalds sent a mail announcing that he was working on a new operating system which was ‘just a hobby, won’t be big and professional’.
 On 5th October 1991, he released the first Linux Kernel. Needless to say, this “little hobby project” has changed the world of computing.
