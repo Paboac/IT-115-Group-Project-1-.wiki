@@ -2,7 +2,7 @@
 
 1. [The Creation of Linux (Louis)](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/The-creation-of-Linux)
 
-2. [Major Linux Developments and Achievements (Luiz)](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Major-Linux-developments-and-achievements-(Luiz))
+2. [Major Linux Developments and Achievements (Luiz)](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Major-Linux-developments-and-achievements)
 
 3. [Effects on Competition and the Enterprise Market (Kaulu)](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Competition-and-Effects-on-the-Enterprise-Market)
 
