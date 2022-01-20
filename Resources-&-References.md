@@ -31,4 +31,5 @@
 > * [Debian Wikipedia](https://en.wikipedia.org/wiki/Debian)
 > * [Xfce Wikipedia](https://en.wikipedia.org/wiki/Xfce)
 > * [GNOME Wikipedia](https://en.wikipedia.org/wiki/GNOME)
-> * [KDE WIkipedia](https://en.wikipedia.org/wiki/KDE)
+> * [KDE Wikipedia](https://en.wikipedia.org/wiki/KDE)
+> * [Android Wikipedia](https://en.wikipedia.org/wiki/Android_(operating_system))
