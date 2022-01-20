@@ -1,4 +1,4 @@
-### [**Homepage**](https://github.com/Paboac/IT-115-Group-Project-1-/wiki)
+### [**Homepage**](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Homepage)
 
 ### [**Table of Contents**](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Table-of-Contents)
 ***
