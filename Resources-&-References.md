@@ -23,4 +23,4 @@
 > * [Fedora Overview](https://getfedora.org/)
 > * [SuSe Overview](https://www.suse.com/company/history/)
 #### Linus Torvalds, the creator of Linux
-https://itsfoss.com/linus-torvalds-facts/
+> * https://itsfoss.com/linus-torvalds-facts/
