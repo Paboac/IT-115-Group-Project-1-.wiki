@@ -6,6 +6,6 @@
 * [Major Linux Developments and Achievements](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Major-Linux-developments-and-achievements)
 * [Effects on Competition and the Enterprise Market](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Competition-and-Effects-on-the-Enterprise-Market)
 * [The Linux Open Source Community](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Linux-Open-Source-Community)
-* [Linus Torvalds](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Linus-Torvalds-is-the-creator-of-Linux)
+* [Linus Torvalds](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Linus-Torvalds)
 ***
 ### [Resources and References](https://github.com/Paboac/IT-115-Group-Project-1-/wiki/Resources-&-References)
