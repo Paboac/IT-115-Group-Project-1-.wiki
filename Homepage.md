@@ -6,7 +6,7 @@ This wiki's topic is focused on the Evolution of Linux. We begin by documenting 
 
 Contact Us: 
 * [Luiz Ramos](https://github.com/Alzavio)
-* [Louis](https://github.com/lashkscc)
+* [Louis Ash-Kaufman](https://github.com/lashkscc)
 * [Kaulu Kahapea-Aquino](http://github.com/kauluka)
-* [Pablo](https://github.com/Paboac)
-* [Faris](https://github.com/Fabsheru77)
+* [Pablo Contreras](https://github.com/Paboac)
+* [Faris Abshiru](https://github.com/Fabsheru77)
